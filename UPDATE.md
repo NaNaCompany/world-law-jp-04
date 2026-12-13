@@ -9,3 +9,11 @@ Empty unpublished source seed. Existing publisher tags, GTM noscript, local-prev
 - Independent source projection verified 212,667 retained text leaves, source-node order, parents and attributes. Omitted 2394 outermost table/formula/figure subtrees with exact position notices. Official-source excerpts are separately labelled. Revision IDs, amendment effective dates and source/text hashes retained; inventory/body type and status metadata agree.
 - All 504 HTML pages, 504 sitemap routes and 6,056 internal links checked. Existing four publisher integrations, GTM noscript, central book banner and local-preview guard placement preserved. Official legislative wording only, with source/reuse and processing notices.
 - Partial original-language text reproduction; not national completeness, independent legal-force certification, Google indexing, browser/device render QA or actual analytics/ad-delivery verification.
+
+<!-- world-law-jp-20261213-ministerial-batch5:source-verified -->
+## 2026-12-13 — 500 additional Japanese law snapshots
+
+- Official MinisterialOrdinance inventory freshly observed 2026-12-13T08:02:35.156364+00:00. Added 500 previously unrepresented law IDs. world-law-jp-04 now holds 1000 editions: 1000 newly covered laws and 0 newer editions. Existing 500 edition HTML files and per-document observation dates are unchanged.
+- Independent source projection verified 175,076 retained text leaves, source-node order, parents and attributes. Omitted 1790 outermost table/formula/figure subtrees with exact position notices. Official-source excerpts are separately labelled. Revision IDs, amendment effective dates and source/text hashes retained; inventory/body type and status metadata agree.
+- All 1004 HTML pages, 1004 sitemap routes and 12,056 internal links checked. Existing four publisher integrations, GTM noscript, central book banner and local-preview guard placement preserved. Official legislative wording only, with source/reuse and processing notices.
+- Partial original-language text reproduction; not national completeness, independent legal-force certification, Google indexing, browser/device render QA or actual analytics/ad-delivery verification.
