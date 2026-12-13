@@ -133,10 +133,10 @@ def reviewed_newer_editions(task,selection):
 def prepare(task):
     selection=load(task/'selection.json');catalog=load(ROOT/'additions-catalog.json')
     law_type=selection.get('officialLawType','Act')
-    kinds={'Act':'act','CabinetOrder':'cabinet-order','ImperialOrder':'imperial-order','MinisterialOrdinance':'ministerial-ordinance'}
+    kinds={'Act':'act','CabinetOrder':'cabinet-order','ImperialOrder':'imperial-order','MinisterialOrdinance':'ministerial-ordinance','Rule':'rule'}
     assert law_type in kinds,'Official legal type requires a separately reviewed renderer/classification path'
     type_review={}
-    if law_type in ['ImperialOrder','MinisterialOrdinance']:
+    if law_type in ['ImperialOrder','MinisterialOrdinance','Rule']:
         assert selection.get('typeSourceReviewFile')=='type-source-review.json','Reviewed source plan required for the selected legal type'
         review_raw=(task/'type-source-review.json').read_bytes()
         assert sha(review_raw)==selection.get('typeSourceReviewSha256'),'Reviewed source plan hash differs'
@@ -217,7 +217,7 @@ def prepare(task):
         rights_label='Japanese Copyright Act Article13(1)'
         if type_review:
             d['documentNature']=reviewed_source['documentNature']
-            assert d['documentNature'] in {'ImperialOrder':['official-imperial-order','historical-treaty-or-explanation'],'MinisterialOrdinance':['official-ministerial-ordinance']}[law_type]
+            assert d['documentNature'] in {'ImperialOrder':['official-imperial-order','historical-treaty-or-explanation'],'MinisterialOrdinance':['official-ministerial-ordinance'],'Rule':['official-rule']}[law_type]
             d['sourceReuseReview']={'sourceSha256':reviewed_source['sourceSha256'],'documentNature':d['documentNature'],'basis':reviewed_source['reuseBasis'],'policy':reviewed_source['rightsPolicy'],'policyUrl':reviewed_source['rightsPolicyUrl'],'scope':'Official API classification and dated snapshot only; no independent certification of current domestic or international legal force.'}
             if d['documentNature']=='historical-treaty-or-explanation':
                 assert '条約' in title

@@ -16,6 +16,12 @@ for filename in ['document-manifest.json']:
 assert load(ROOT/'catalog.json')['documents']==[], 'Initial catalog remains distinct from edition additions'
 ids=set();editions=set();hashes=set()
 for d in documents:
+    reviewed_kinds={'MinisterialOrdinance':('ministerial-ordinance','official-ministerial-ordinance'),'Rule':('rule','official-rule')}
+    assert d['officialLawType'] in reviewed_kinds,'Unreviewed legal type in JP04'
+    expected_kind,expected_nature=reviewed_kinds[d['officialLawType']]
+    assert d['kind']==expected_kind and d['documentNature']==expected_nature
+    assert d['bodyRevisionMetadata']['law_type']==d['officialLawType']
+    assert d['sourceReuseReview']['documentNature']==expected_nature and d['sourceReuseReview']['sourceSha256']==d['sourceSha256'] and d['sourceReuseReview']['policy']=='PDL1.0'
     assert d['id'] not in ids;ids.add(d['id'])
     edition=(d['lawIdentifier'],d['revisionIdentifier']);assert edition not in editions;editions.add(edition)
     assert d['textSha256'] not in hashes;hashes.add(d['textSha256'])
@@ -53,7 +59,7 @@ private_checks=0
 if len(sys.argv)==2:
     task=Path(sys.argv[1]).resolve();accepted=load(task/'accepted-batch.json')
     selected_type=load(task/'selection.json').get('officialLawType')
-    type_plan=load(task/'type-source-review.json') if selected_type in ['ImperialOrder','MinisterialOrdinance'] else None
+    type_plan=load(task/'type-source-review.json') if selected_type in ['ImperialOrder','MinisterialOrdinance','Rule'] else None
     type_sources={d['revisionIdentifier']:d for d in type_plan['documents']} if type_plan else {}
     if type_plan:assert type_plan['passed'] and type_plan['reviewedDocuments']==len(accepted['documents'])
     receipt_map={r['revisionIdentifier']:r for r in load(task/'source-receipts.json')['documents']} if selected_type else {}
@@ -62,7 +68,7 @@ if len(sys.argv)==2:
         raw=(task/('source-'+d['revisionIdentifier']+'.json')).read_bytes();source=json.loads(raw.decode('utf-8'));assert sha(raw)==d['sourceSha256']
         if selected_type:
             assert d['officialLawType']==source['law_info']['law_type']==source['revision_info']['law_type']==selected_type
-            assert d['kind']=={'Act':'act','CabinetOrder':'cabinet-order','ImperialOrder':'imperial-order','MinisterialOrdinance':'ministerial-ordinance'}[selected_type]
+            assert d['kind']=={'Act':'act','CabinetOrder':'cabinet-order','ImperialOrder':'imperial-order','MinisterialOrdinance':'ministerial-ordinance','Rule':'rule'}[selected_type]
             receipt=receipt_map[d['revisionIdentifier']]
             assert d['retrievedAt']==receipt['retrievedAt'] and d['sourceSha256']==receipt['sha256']
             if type_plan:
