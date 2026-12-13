@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 2,
+  "repository": "world-law-jp-04",
+  "publicBase": "https://nanalab.kr/world-law-jp-04/",
+  "fullSplitComplete": false,
+  "complete": false,
+  "scopeAsOf": null,
+  "counts": {
+    "localLawDocuments": 0,
+    "localNavigationPages": 4,
+    "localCanonicalPages": 4,
+    "localRedirectPages": 0,
+    "localHtmlPages": 4,
+    "newlyCoveredLawIDs": 0,
+    "additionalNewerEditions": 0
+  },
+  "interfaceLanguages": [
+    "ko",
+    "en",
+    "zh",
+    "es"
+  ],
+  "sitemap": "sitemap.xml",
+  "textOnly": true,
+  "imagesProvided": false,
+  "pdfsProvided": false,
+  "translation": false,
+  "officialSourceExcerptDocuments": 0,
+  "omittedSubtrees": 0,
+  "scope": "Partial unofficial original-language legislative snapshots, not a complete national corpus or certification of legal force. Figures, tables and formulas are omitted with exact notices. Separate newer editions retain links to earlier snapshots.",
+  "observationScope": {
+    "earliest": null,
+    "latest": null,
+    "observations": [],
+    "meaning": "Empty unpublished shard seed. Future documents retain their own dated official observations."
+  }
+}
