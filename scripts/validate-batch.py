@@ -86,6 +86,13 @@ if len(sys.argv)==2:
             if d['documentNature']=='historical-treaty-or-explanation':
                 assert d['rightsUrl']=='https://www.digital.go.jp/resources/open_data/public_data_license_v1.0'
                 assert 'not an independent statement of current international force' in text and 'PDL1.0' in d['reuseConditions'][0]
+        if load(task/'selection.json').get('selectionOrigin')=='actual-official-per-law-revision-history':
+            assert d['selectionMetadataSource']['method']=='actual-official-per-law-revision-history'
+            assert d['selectionMetadataSource']['actualRevisionRow']==load(task/'selection.json')['selected'][0]['current_revision_info']
+            assert d['differingListObservation']['actualRevisionRow']['current_revision_status']=='PreviousEnforced'
+            assert d['officialRevisionMetadataOrigin']==d['selectionMetadataSource']['url']
+            assert '>Official revision history</a>' in text and '>Dated '+selected_type+' inventory</a>' not in text
+            assert 'No whole-law census' in d['scopeDefinition'] and '<dt>Differing official law-list view</dt>' in text
         private_checks+=1
     if accepted.get('editionIntent')=='newer-edition':
         reviewed=module.reviewed_newer_editions(task,load(task/'selection.json'))

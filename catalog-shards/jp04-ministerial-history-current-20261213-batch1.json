@@ -1,0 +1,934 @@
+{
+  "schemaVersion": 1,
+  "id": "jp04-ministerial-history-current-20261213-batch1",
+  "repository": "world-law-jp-04",
+  "officialLawType": "MinisterialOrdinance",
+  "selectionOrigin": "actual-official-per-law-revision-history",
+  "scopeAsOf": "2026-12-13T11:16:13.555061+00:00",
+  "complete": false,
+  "description": "Actual official history-current metadata, with differing law-list observations preserved. Not a whole-law census or legal-force certificate.",
+  "sourceReviewSha256": "dd4fee42d420ac7bcd24e2a7ae7c76b644c2b30d781c4d008ddb2e5962356fd1",
+  "totalDocuments": 1,
+  "documents": [
+    {
+      "id": "jp-egov-332m50000040015_20261203_508m60000040021",
+      "country": "JP",
+      "countryNameKo": "일본",
+      "title": "租税特別措置法施行規則",
+      "documentLanguage": "ja",
+      "kind": "ministerial-ordinance",
+      "sourcePage": "https://laws.e-gov.go.jp/law/332M50000040015",
+      "publisher": "デジタル庁・e-Gov 法令検索",
+      "versionLabel": "Partial original-language text snapshot; tables, formulas and figures omitted with source-position notices where present. 昭和三十二年大蔵省令第十五号; revision 332M50000040015_20261203_508M60000040021; amendment effective 2026-12-03; API metadata observed 2026-12-13T11:16:13.555061+00:00. Not certification of legal force.",
+      "retrievedAt": "2026-12-13T11:23:14.398855+00:00",
+      "rights": "著作権法第十三条第一号：憲法その他の法令は同章の権利の目的とならない。Official legislative wording only; PDL1.0 where applicable.",
+      "rightsUrl": "https://laws.e-gov.go.jp/law/345AC0000000048",
+      "sourceSha256": "99431d42eb3be17fd7922a539e17050b3c9dc5ffa3184164a07ace600ff51fe0",
+      "textSha256": "7a572da0b519ebd833bdd4e44bc81fc8051847c07881602de7969a2e5053da7d",
+      "extraction": "Official UTF-8 JSON, pinned revision. jp-text-structure-v3 retains exact text leaves, order, source-node parents and every source attribute. Tables, formulas and figures are omitted as entire subtrees at their source positions; adjacent titles/remarks remain. Source annotations are separated from statutory text. No legal-currentness or completeness certification.",
+      "completenessChecks": [
+        "Strict UTF-8; official law ID, revision ID, title and amendment effective date checked against the unchanged official per-law revision-history row and independently fetched exact body. Older law-list observations remain unchanged.",
+        "Independent HTMLParser projection matches every retained leaf, parent, source attribute and outermost omission.",
+        "All original source leaves partitioned into retained text or explicitly omitted subtrees.",
+        "No rewriting, translation, source-structure correction or legal-force inference."
+      ],
+      "reuseConditions": [
+        "Scope limited to official legislative wording under Japanese Copyright Act Article13(1).",
+        "出典：e-Gov 法令検索（デジタル庁）。法令の公式JSONをもとに NaNa Law Library がテキスト表示へ加工。表・数式・図を省略した部分再現であり、政府作成の未加工原本ではありません。",
+        "Where applicable: e-Gov terms https://laws.e-gov.go.jp/terms and PDL1.0 https://www.digital.go.jp/resources/open_data/public_data_license_v1.0. Preserve source credit and disclosure of processing; no government endorsement is implied.",
+        "No government logos, site design, third-party commentary, images or linked external database content reproduced."
+      ],
+      "lawIdentifier": "332M50000040015",
+      "revisionIdentifier": "332M50000040015_20261203_508M60000040021",
+      "effectiveDate": "2026-12-03",
+      "effectiveDateMeaning": "Effective date of amendment for this revision, not necessarily original law commencement.",
+      "promulgationDate": "1957-03-31",
+      "amendmentPromulgationDate": "2026-03-31",
+      "officialRevisionMetadataOrigin": "https://laws.e-gov.go.jp/api/2/law_revisions/332M50000040015",
+      "bodyRevisionMetadata": {
+        "law_revision_id": "332M50000040015_20261203_508M60000040021",
+        "law_type": "MinisterialOrdinance",
+        "law_title": "租税特別措置法施行規則",
+        "law_title_kana": "そぜいとくべつそちほうしこうきそく",
+        "abbrev": "租特法施行規則",
+        "category": "国税",
+        "updated": "2026-12-01T10:43:58+09:00",
+        "amendment_promulgate_date": "2026-03-31",
+        "amendment_enforcement_date": "2026-12-03",
+        "amendment_enforcement_comment": null,
+        "amendment_scheduled_enforcement_date": null,
+        "amendment_law_id": "508M60000040021",
+        "amendment_law_title": "租税特別措置法施行規則等の一部を改正する省令",
+        "amendment_law_title_kana": null,
+        "amendment_law_num": "令和八年財務省令第二十一号",
+        "amendment_type": "3",
+        "repeal_status": "None",
+        "repeal_date": null,
+        "remain_in_force": false,
+        "mission": "New",
+        "current_revision_status": "CurrentEnforced"
+      },
+      "bodyRevisionMetadataOrigin": "https://laws.e-gov.go.jp/api/2/law_data/332M50000040015_20261203_508M60000040021",
+      "sourceData": "https://laws.e-gov.go.jp/api/2/law_data/332M50000040015_20261203_508M60000040021",
+      "editionIntent": "new-law",
+      "editionScope": "current-at-check",
+      "scopeAsOf": "2026-12-13T11:16:13.555061+00:00",
+      "scopeDefinition": "Selected from the actual official per-law revision history observed 2026-12-13T11:16:13.555061+00:00; its unchanged CurrentEnforced/None row independently matches the exact body. The older PreviousEnforced law-list observation is retained separately. No whole-law census or independent legal-force certification.",
+      "omissions": [
+        {
+          "type": "table",
+          "position": "/law_full_text/children/1/children/4/children/1/children/18/children/2/children/2/children/0",
+          "scope": "Entire official Table subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Table omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 1125,
+          "subtreeSha256": "1485aa5efa80d140df8eb5a12c02de9c5a8fd7a5652270ab25a4f897d1eaeab0"
+        },
+        {
+          "type": "table",
+          "position": "/law_full_text/children/1/children/4/children/1/children/23/children/3/children/2/children/0",
+          "scope": "Entire official Table subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Table omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 1521,
+          "subtreeSha256": "0d60357fbcb50281fdfe9e097d385b249ab39d463fb516b7013eb049b7a5000b"
+        },
+        {
+          "type": "table",
+          "position": "/law_full_text/children/1/children/4/children/1/children/23/children/5/children/2/children/0",
+          "scope": "Entire official Table subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Table omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 1638,
+          "subtreeSha256": "944995a01f536a7d9eae320015bff2a228f0d9eb3f00754b2d1e3c0a8c993300"
+        },
+        {
+          "type": "table",
+          "position": "/law_full_text/children/1/children/4/children/1/children/25/children/36/children/2/children/0",
+          "scope": "Entire official Table subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Table omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 2516,
+          "subtreeSha256": "a895906dc5aec1db5c5f12c490aa0459eeb18218cfc5ee48fe9692022c6321ff"
+        },
+        {
+          "type": "table",
+          "position": "/law_full_text/children/1/children/4/children/1/children/26/children/16/children/2/children/0",
+          "scope": "Entire official Table subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Table omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 2787,
+          "subtreeSha256": "b79f28fba1f1900a23bff09056eb83a87b8c4d91b17176972e79ca016a401487"
+        },
+        {
+          "type": "table",
+          "position": "/law_full_text/children/1/children/4/children/1/children/76/children/3/children/2/children/0",
+          "scope": "Entire official Table subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Table omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 5840,
+          "subtreeSha256": "d7872c46389ab6736b8bffb9da931ee0f066ddb433ad72a82054f6150c04fd09"
+        },
+        {
+          "type": "table",
+          "position": "/law_full_text/children/1/children/4/children/1/children/129/children/26/children/2/children/0",
+          "scope": "Entire official Table subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Table omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 13344,
+          "subtreeSha256": "0a11201492e79e26d4c48645317fc4b8c4fa6d7235ad1cc8ed69548d3374a414"
+        },
+        {
+          "type": "table",
+          "position": "/law_full_text/children/1/children/4/children/1/children/136/children/4/children/2/children/0",
+          "scope": "Entire official Table subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Table omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 14799,
+          "subtreeSha256": "affe601b08ad0d5270e33b5ac980ff4fa9a11584a94c6dccee0868af0c659b5d"
+        },
+        {
+          "type": "table",
+          "position": "/law_full_text/children/1/children/4/children/1/children/136/children/5/children/2/children/0",
+          "scope": "Entire official Table subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Table omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 14946,
+          "subtreeSha256": "c7e2c537b4ed0dc4f4308d00b7b0b90219e8f8a150a5776d35ca74e6fda4fd06"
+        },
+        {
+          "type": "table",
+          "position": "/law_full_text/children/1/children/4/children/1/children/160/children/16/children/2/children/0",
+          "scope": "Entire official Table subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Table omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 18002,
+          "subtreeSha256": "bf43b8895a996d0a0018afb44a7c5637e9e3d1e83622980fd9e7b991e5c763ef"
+        },
+        {
+          "type": "table",
+          "position": "/law_full_text/children/1/children/4/children/2/children/50/children/5/children/2/children/0",
+          "scope": "Entire official Table subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Table omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 26360,
+          "subtreeSha256": "3ab21f3fe8b096242f3fd9abbbbbb750277ee32ada1f88f318dc25264d5719af"
+        },
+        {
+          "type": "table",
+          "position": "/law_full_text/children/1/children/4/children/2/children/50/children/6/children/2/children/0",
+          "scope": "Entire official Table subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Table omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 26505,
+          "subtreeSha256": "004e58ac041395b5904d475c65643ee9d71883a03f132c04a8c608d3dab972eb"
+        },
+        {
+          "type": "table",
+          "position": "/law_full_text/children/1/children/4/children/3/children/19/children/37/children/2/children/0",
+          "scope": "Entire official Table subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Table omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 33267,
+          "subtreeSha256": "ab605af2a35228d7a3ee1a21e6d00354fcf889d6834f7796f3483b4286c918cf"
+        },
+        {
+          "type": "table",
+          "position": "/law_full_text/children/1/children/28/children/6/children/1/children/0/children/1/children/0/children/0",
+          "scope": "Entire official Table subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Table omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 43010,
+          "subtreeSha256": "1a08a18e14bea036dd3847a3d80a8b486a1eb01bd8a423b03473b7c3219d43cc"
+        },
+        {
+          "type": "table",
+          "position": "/law_full_text/children/1/children/28/children/6/children/1/children/0/children/3/children/0/children/0",
+          "scope": "Entire official Table subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Table omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 43026,
+          "subtreeSha256": "f252fd8aa67754e9741e0cbef01a9a45ee8f5707ca92ac061d7452bcc55ef070"
+        },
+        {
+          "type": "table",
+          "position": "/law_full_text/children/1/children/101/children/5/children/1/children/0/children/1/children/0/children/0",
+          "scope": "Entire official Table subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Table omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 44197,
+          "subtreeSha256": "a3e7688dfeee701c8f1730d685f7a942a8d88143f39de06aaf9b2cb345a955c3"
+        },
+        {
+          "type": "table",
+          "position": "/law_full_text/children/1/children/101/children/5/children/1/children/0/children/3/children/0/children/0",
+          "scope": "Entire official Table subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Table omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 44240,
+          "subtreeSha256": "10e777c945e1bb4f0fbed48d1ca8d4e6abfe1b854346a3e65c6bd017408aa5c6"
+        },
+        {
+          "type": "table",
+          "position": "/law_full_text/children/1/children/128/children/3/children/2/children/0",
+          "scope": "Entire official Table subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Table omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 44591,
+          "subtreeSha256": "708e818486b2c0ae3e7eb2a4d158b1b00ecaf100f10bae3fddf26be47fc56c11"
+        },
+        {
+          "type": "table",
+          "position": "/law_full_text/children/1/children/193/children/9/children/4/children/2/children/0",
+          "scope": "Entire official Table subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Table omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 46870,
+          "subtreeSha256": "d32274d7e92a444877590b67cd00946be66bcfffbf8aa8de13585ad791a5034c"
+        },
+        {
+          "type": "table",
+          "position": "/law_full_text/children/1/children/196/children/3/children/4/children/2/children/0",
+          "scope": "Entire official Table subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Table omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 47105,
+          "subtreeSha256": "538fd4ee100bc580350ed83280bd45928bc06161ce1612c145bb3aa8e5493ce4"
+        },
+        {
+          "type": "table",
+          "position": "/law_full_text/children/1/children/235/children/17/children/5/children/2/children/0",
+          "scope": "Entire official Table subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Table omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 48888,
+          "subtreeSha256": "01e60c214030b54f0f545757d1a6e12bfd64ce3df544b781a658aed8ff003620"
+        },
+        {
+          "type": "table",
+          "position": "/law_full_text/children/1/children/245/children/14/children/13/children/2/children/0",
+          "scope": "Entire official Table subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Table omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 49613,
+          "subtreeSha256": "10072ea5ab4339a3eaab14047f3ffa303c4d899e7b65f9c2ac1fffc7f3b10d6f"
+        },
+        {
+          "type": "table",
+          "position": "/law_full_text/children/1/children/280/children/11/children/2/children/2/children/0",
+          "scope": "Entire official Table subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Table omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 51546,
+          "subtreeSha256": "9bf4860eb1c2ce131d4eb6d9fdab5c2b13c39cc0601d4bc66637a85a9223cfb4"
+        },
+        {
+          "type": "table",
+          "position": "/law_full_text/children/1/children/280/children/12/children/2/children/2/children/0",
+          "scope": "Entire official Table subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Table omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 51619,
+          "subtreeSha256": "593c3fcb95442fe568cedfc4dc83398296a3167345b4548525c30aa8cf70dc50"
+        },
+        {
+          "type": "table",
+          "position": "/law_full_text/children/1/children/280/children/19/children/2/children/2/children/0",
+          "scope": "Entire official Table subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Table omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 51747,
+          "subtreeSha256": "37ed4366a786ea00ec82933edad74281479c4f90b02b38acaa1f051428b7b4c2"
+        },
+        {
+          "type": "table",
+          "position": "/law_full_text/children/1/children/280/children/20/children/2/children/2/children/0",
+          "scope": "Entire official Table subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Table omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 51824,
+          "subtreeSha256": "e4f727a020ab60330d2781d1e01bb4d4a4056bbdb335ef9182b289d39a2875f8"
+        },
+        {
+          "type": "table",
+          "position": "/law_full_text/children/1/children/315/children/13/children/5/children/2/children/0",
+          "scope": "Entire official Table subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Table omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 53919,
+          "subtreeSha256": "eeb6425d183d4a4ea8cd1914c58c4182ad00ea9f4f2b5df5a2967946a0113572"
+        },
+        {
+          "type": "table",
+          "position": "/law_full_text/children/1/children/315/children/18/children/5/children/2/children/0",
+          "scope": "Entire official Table subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Table omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 54047,
+          "subtreeSha256": "bf8b8f5842132302f2469925a6185c5405f265462568e29273e4b338e15bfc81"
+        },
+        {
+          "type": "table",
+          "position": "/law_full_text/children/1/children/341/children/4/children/2/children/2/children/0",
+          "scope": "Entire official Table subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Table omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 56029,
+          "subtreeSha256": "014a3359affdcd4928e461c739450d0fe9a02540a88006a14a6aaab0aaa5cb54"
+        },
+        {
+          "type": "table",
+          "position": "/law_full_text/children/1/children/341/children/11/children/2/children/2/children/0",
+          "scope": "Entire official Table subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Table omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 56159,
+          "subtreeSha256": "e1fc43550913fab40e28ecf0b3c6047c48f2ee18aab56fc183b6473f0d0c4f4c"
+        },
+        {
+          "type": "table",
+          "position": "/law_full_text/children/1/children/341/children/11/children/3/children/2/children/0",
+          "scope": "Entire official Table subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Table omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 56341,
+          "subtreeSha256": "067c8a0326919dc1270ebfa64e2cec5ce8e42854f7e86b22fe49d056fd9b4ef7"
+        },
+        {
+          "type": "table",
+          "position": "/law_full_text/children/1/children/341/children/15/children/2/children/2/children/0",
+          "scope": "Entire official Table subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Table omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 56442,
+          "subtreeSha256": "a5fe5a2b520ba1484872cb4a15b8f7bba66d4dfebbbfe4ebe676223b750e229b"
+        },
+        {
+          "type": "table",
+          "position": "/law_full_text/children/1/children/341/children/15/children/3/children/2/children/0",
+          "scope": "Entire official Table subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Table omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 56610,
+          "subtreeSha256": "5d48c43383c40a26b60496be0c3cf2cbba2ffbe1c026257520e41c466ebc214f"
+        },
+        {
+          "type": "table",
+          "position": "/law_full_text/children/1/children/344/children/14/children/2/children/1/children/0/children/1/children/0/children/0",
+          "scope": "Entire official Table subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Table omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 57009,
+          "subtreeSha256": "e633fe1f3c311f62f24a44d9d753dbd6162a73f779c4062b0dad6570c0aece0d"
+        },
+        {
+          "type": "table",
+          "position": "/law_full_text/children/1/children/344/children/14/children/2/children/1/children/0/children/3/children/0/children/0",
+          "scope": "Entire official Table subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Table omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 57022,
+          "subtreeSha256": "f32b5c591d6261cec6dda503eba8a27701fd0c701632a8507eda3786ffe02ddf"
+        },
+        {
+          "type": "table",
+          "position": "/law_full_text/children/1/children/379/children/5/children/6/children/1/children/1/children/1/children/0/children/0",
+          "scope": "Entire official Table subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Table omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 58783,
+          "subtreeSha256": "e9b1adfe28fe2be861e202167a6ca9238d067fc3cc292d6cf1469e605390918f"
+        },
+        {
+          "type": "table",
+          "position": "/law_full_text/children/1/children/379/children/5/children/6/children/1/children/1/children/3/children/0/children/0",
+          "scope": "Entire official Table subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Table omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 58789,
+          "subtreeSha256": "b35ec503881bad0ade206411b4af8dac22bf5f1e6e4cd63923f39d5a52e572ee"
+        },
+        {
+          "type": "figure",
+          "position": "/law_full_text/children/1/children/409/children/2/children/0/children/0",
+          "scope": "Entire official Fig subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Fig omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 60017,
+          "subtreeSha256": "4f0f9f37abd8a5c751abd3a1c8ee9add8c92db32e78de7b38adc7d2c5f7116a5"
+        },
+        {
+          "type": "figure",
+          "position": "/law_full_text/children/1/children/410/children/2/children/0/children/0",
+          "scope": "Entire official Fig subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Fig omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 60023,
+          "subtreeSha256": "4f0f9f37abd8a5c751abd3a1c8ee9add8c92db32e78de7b38adc7d2c5f7116a5"
+        },
+        {
+          "type": "figure",
+          "position": "/law_full_text/children/1/children/411/children/2/children/0/children/0",
+          "scope": "Entire official Fig subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Fig omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 60029,
+          "subtreeSha256": "4f0f9f37abd8a5c751abd3a1c8ee9add8c92db32e78de7b38adc7d2c5f7116a5"
+        },
+        {
+          "type": "figure",
+          "position": "/law_full_text/children/1/children/412/children/2/children/0/children/0",
+          "scope": "Entire official Fig subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Fig omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 60035,
+          "subtreeSha256": "4f0f9f37abd8a5c751abd3a1c8ee9add8c92db32e78de7b38adc7d2c5f7116a5"
+        },
+        {
+          "type": "figure",
+          "position": "/law_full_text/children/1/children/413/children/2/children/0/children/0",
+          "scope": "Entire official Fig subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Fig omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 60041,
+          "subtreeSha256": "4f0f9f37abd8a5c751abd3a1c8ee9add8c92db32e78de7b38adc7d2c5f7116a5"
+        },
+        {
+          "type": "figure",
+          "position": "/law_full_text/children/1/children/414/children/2/children/0/children/0",
+          "scope": "Entire official Fig subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Fig omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 60047,
+          "subtreeSha256": "4f0f9f37abd8a5c751abd3a1c8ee9add8c92db32e78de7b38adc7d2c5f7116a5"
+        },
+        {
+          "type": "figure",
+          "position": "/law_full_text/children/1/children/415/children/2/children/0/children/0",
+          "scope": "Entire official Fig subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Fig omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 60053,
+          "subtreeSha256": "4f0f9f37abd8a5c751abd3a1c8ee9add8c92db32e78de7b38adc7d2c5f7116a5"
+        },
+        {
+          "type": "figure",
+          "position": "/law_full_text/children/1/children/416/children/2/children/0/children/0",
+          "scope": "Entire official Fig subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Fig omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 60059,
+          "subtreeSha256": "4f0f9f37abd8a5c751abd3a1c8ee9add8c92db32e78de7b38adc7d2c5f7116a5"
+        },
+        {
+          "type": "figure",
+          "position": "/law_full_text/children/1/children/417/children/2/children/0/children/0",
+          "scope": "Entire official Fig subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Fig omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 60065,
+          "subtreeSha256": "4f0f9f37abd8a5c751abd3a1c8ee9add8c92db32e78de7b38adc7d2c5f7116a5"
+        },
+        {
+          "type": "figure",
+          "position": "/law_full_text/children/1/children/418/children/2/children/0/children/0",
+          "scope": "Entire official Fig subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Fig omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 60071,
+          "subtreeSha256": "4f0f9f37abd8a5c751abd3a1c8ee9add8c92db32e78de7b38adc7d2c5f7116a5"
+        },
+        {
+          "type": "figure",
+          "position": "/law_full_text/children/1/children/419/children/2/children/0/children/0",
+          "scope": "Entire official Fig subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Fig omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 60077,
+          "subtreeSha256": "4f0f9f37abd8a5c751abd3a1c8ee9add8c92db32e78de7b38adc7d2c5f7116a5"
+        },
+        {
+          "type": "figure",
+          "position": "/law_full_text/children/1/children/420/children/2/children/0/children/0",
+          "scope": "Entire official Fig subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Fig omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 60083,
+          "subtreeSha256": "4f0f9f37abd8a5c751abd3a1c8ee9add8c92db32e78de7b38adc7d2c5f7116a5"
+        },
+        {
+          "type": "figure",
+          "position": "/law_full_text/children/1/children/421/children/2/children/0/children/0",
+          "scope": "Entire official Fig subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Fig omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 60089,
+          "subtreeSha256": "4f0f9f37abd8a5c751abd3a1c8ee9add8c92db32e78de7b38adc7d2c5f7116a5"
+        },
+        {
+          "type": "figure",
+          "position": "/law_full_text/children/1/children/422/children/2/children/0/children/0",
+          "scope": "Entire official Fig subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Fig omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 60095,
+          "subtreeSha256": "4f0f9f37abd8a5c751abd3a1c8ee9add8c92db32e78de7b38adc7d2c5f7116a5"
+        },
+        {
+          "type": "figure",
+          "position": "/law_full_text/children/1/children/423/children/2/children/0/children/0",
+          "scope": "Entire official Fig subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Fig omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 60101,
+          "subtreeSha256": "4f0f9f37abd8a5c751abd3a1c8ee9add8c92db32e78de7b38adc7d2c5f7116a5"
+        },
+        {
+          "type": "figure",
+          "position": "/law_full_text/children/1/children/424/children/2/children/0/children/0",
+          "scope": "Entire official Fig subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Fig omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 60107,
+          "subtreeSha256": "4f0f9f37abd8a5c751abd3a1c8ee9add8c92db32e78de7b38adc7d2c5f7116a5"
+        },
+        {
+          "type": "figure",
+          "position": "/law_full_text/children/1/children/425/children/1/children/0/children/0",
+          "scope": "Entire official Fig subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Fig omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 60112,
+          "subtreeSha256": "4f0f9f37abd8a5c751abd3a1c8ee9add8c92db32e78de7b38adc7d2c5f7116a5"
+        },
+        {
+          "type": "figure",
+          "position": "/law_full_text/children/1/children/426/children/1/children/0/children/0",
+          "scope": "Entire official Fig subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Fig omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 60117,
+          "subtreeSha256": "4f0f9f37abd8a5c751abd3a1c8ee9add8c92db32e78de7b38adc7d2c5f7116a5"
+        },
+        {
+          "type": "figure",
+          "position": "/law_full_text/children/1/children/427/children/2/children/0/children/0",
+          "scope": "Entire official Fig subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Fig omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 60123,
+          "subtreeSha256": "4f0f9f37abd8a5c751abd3a1c8ee9add8c92db32e78de7b38adc7d2c5f7116a5"
+        },
+        {
+          "type": "figure",
+          "position": "/law_full_text/children/1/children/428/children/2/children/0/children/0",
+          "scope": "Entire official Fig subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Fig omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 60129,
+          "subtreeSha256": "4f0f9f37abd8a5c751abd3a1c8ee9add8c92db32e78de7b38adc7d2c5f7116a5"
+        },
+        {
+          "type": "figure",
+          "position": "/law_full_text/children/1/children/429/children/2/children/0/children/0",
+          "scope": "Entire official Fig subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Fig omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 60135,
+          "subtreeSha256": "4f0f9f37abd8a5c751abd3a1c8ee9add8c92db32e78de7b38adc7d2c5f7116a5"
+        },
+        {
+          "type": "figure",
+          "position": "/law_full_text/children/1/children/430/children/2/children/0/children/0",
+          "scope": "Entire official Fig subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Fig omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 60141,
+          "subtreeSha256": "4f0f9f37abd8a5c751abd3a1c8ee9add8c92db32e78de7b38adc7d2c5f7116a5"
+        },
+        {
+          "type": "figure",
+          "position": "/law_full_text/children/1/children/431/children/2/children/0/children/0",
+          "scope": "Entire official Fig subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Fig omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 60147,
+          "subtreeSha256": "4f0f9f37abd8a5c751abd3a1c8ee9add8c92db32e78de7b38adc7d2c5f7116a5"
+        },
+        {
+          "type": "figure",
+          "position": "/law_full_text/children/1/children/432/children/2/children/0/children/0",
+          "scope": "Entire official Fig subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Fig omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 60153,
+          "subtreeSha256": "4f0f9f37abd8a5c751abd3a1c8ee9add8c92db32e78de7b38adc7d2c5f7116a5"
+        },
+        {
+          "type": "figure",
+          "position": "/law_full_text/children/1/children/433/children/2/children/0/children/0",
+          "scope": "Entire official Fig subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Fig omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 60159,
+          "subtreeSha256": "4f0f9f37abd8a5c751abd3a1c8ee9add8c92db32e78de7b38adc7d2c5f7116a5"
+        },
+        {
+          "type": "figure",
+          "position": "/law_full_text/children/1/children/434/children/2/children/0/children/0",
+          "scope": "Entire official Fig subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Fig omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 60165,
+          "subtreeSha256": "4f0f9f37abd8a5c751abd3a1c8ee9add8c92db32e78de7b38adc7d2c5f7116a5"
+        },
+        {
+          "type": "figure",
+          "position": "/law_full_text/children/1/children/435/children/2/children/0/children/0",
+          "scope": "Entire official Fig subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Fig omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 60171,
+          "subtreeSha256": "4f0f9f37abd8a5c751abd3a1c8ee9add8c92db32e78de7b38adc7d2c5f7116a5"
+        },
+        {
+          "type": "figure",
+          "position": "/law_full_text/children/1/children/437/children/2/children/0/children/0",
+          "scope": "Entire official Fig subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Fig omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 60220,
+          "subtreeSha256": "4f0f9f37abd8a5c751abd3a1c8ee9add8c92db32e78de7b38adc7d2c5f7116a5"
+        },
+        {
+          "type": "figure",
+          "position": "/law_full_text/children/1/children/438/children/2/children/0/children/0",
+          "scope": "Entire official Fig subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Fig omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 60226,
+          "subtreeSha256": "4f0f9f37abd8a5c751abd3a1c8ee9add8c92db32e78de7b38adc7d2c5f7116a5"
+        },
+        {
+          "type": "figure",
+          "position": "/law_full_text/children/1/children/439/children/2/children/0/children/0",
+          "scope": "Entire official Fig subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Fig omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 60232,
+          "subtreeSha256": "4f0f9f37abd8a5c751abd3a1c8ee9add8c92db32e78de7b38adc7d2c5f7116a5"
+        },
+        {
+          "type": "figure",
+          "position": "/law_full_text/children/1/children/440/children/2/children/0/children/0",
+          "scope": "Entire official Fig subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Fig omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 60238,
+          "subtreeSha256": "4f0f9f37abd8a5c751abd3a1c8ee9add8c92db32e78de7b38adc7d2c5f7116a5"
+        },
+        {
+          "type": "figure",
+          "position": "/law_full_text/children/1/children/441/children/2/children/0/children/0",
+          "scope": "Entire official Fig subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Fig omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 60244,
+          "subtreeSha256": "4f0f9f37abd8a5c751abd3a1c8ee9add8c92db32e78de7b38adc7d2c5f7116a5"
+        },
+        {
+          "type": "figure",
+          "position": "/law_full_text/children/1/children/442/children/2/children/0/children/0",
+          "scope": "Entire official Fig subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Fig omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 60250,
+          "subtreeSha256": "4f0f9f37abd8a5c751abd3a1c8ee9add8c92db32e78de7b38adc7d2c5f7116a5"
+        },
+        {
+          "type": "figure",
+          "position": "/law_full_text/children/1/children/443/children/2/children/0/children/0",
+          "scope": "Entire official Fig subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Fig omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 60256,
+          "subtreeSha256": "4f0f9f37abd8a5c751abd3a1c8ee9add8c92db32e78de7b38adc7d2c5f7116a5"
+        },
+        {
+          "type": "figure",
+          "position": "/law_full_text/children/1/children/444/children/2/children/0/children/0",
+          "scope": "Entire official Fig subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Fig omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 60262,
+          "subtreeSha256": "4f0f9f37abd8a5c751abd3a1c8ee9add8c92db32e78de7b38adc7d2c5f7116a5"
+        },
+        {
+          "type": "figure",
+          "position": "/law_full_text/children/1/children/445/children/2/children/0/children/0",
+          "scope": "Entire official Fig subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Fig omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 60268,
+          "subtreeSha256": "4f0f9f37abd8a5c751abd3a1c8ee9add8c92db32e78de7b38adc7d2c5f7116a5"
+        },
+        {
+          "type": "figure",
+          "position": "/law_full_text/children/1/children/446/children/2/children/0/children/0",
+          "scope": "Entire official Fig subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Fig omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 60274,
+          "subtreeSha256": "4f0f9f37abd8a5c751abd3a1c8ee9add8c92db32e78de7b38adc7d2c5f7116a5"
+        },
+        {
+          "type": "figure",
+          "position": "/law_full_text/children/1/children/447/children/2/children/0/children/0",
+          "scope": "Entire official Fig subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Fig omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 60280,
+          "subtreeSha256": "4f0f9f37abd8a5c751abd3a1c8ee9add8c92db32e78de7b38adc7d2c5f7116a5"
+        },
+        {
+          "type": "figure",
+          "position": "/law_full_text/children/1/children/448/children/2/children/0/children/0",
+          "scope": "Entire official Fig subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Fig omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 60286,
+          "subtreeSha256": "4f0f9f37abd8a5c751abd3a1c8ee9add8c92db32e78de7b38adc7d2c5f7116a5"
+        },
+        {
+          "type": "figure",
+          "position": "/law_full_text/children/1/children/450/children/2/children/0/children/0",
+          "scope": "Entire official Fig subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Fig omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 60295,
+          "subtreeSha256": "4f0f9f37abd8a5c751abd3a1c8ee9add8c92db32e78de7b38adc7d2c5f7116a5"
+        },
+        {
+          "type": "figure",
+          "position": "/law_full_text/children/1/children/451/children/2/children/0/children/0",
+          "scope": "Entire official Fig subtree, including descendants. Adjacent titles and remarks outside the subtree remain.",
+          "notice": "Portal omission, not statutory wording: Fig omitted at this source position.",
+          "officialUrl": "https://laws.e-gov.go.jp/law/332M50000040015",
+          "sourceNode": 60301,
+          "subtreeSha256": "4f0f9f37abd8a5c751abd3a1c8ee9add8c92db32e78de7b38adc7d2c5f7116a5"
+        }
+      ],
+      "officialSourceExcerpt": false,
+      "structuredRendering": {
+        "renderer": "jp-text-structure-v3",
+        "htmlSha256": "36c5389015d7ee723e74abde839967e58e08210620fbb45f78b9baa79d43421c",
+        "sourceLeafSequenceSha256": "d6f6263b0214ab0932f866280fd2bbf1b9228b07a80de801390274c59be43f75",
+        "retainedLeafSequenceSha256": "69887be9728a2b5853536f7e0a655075f4698d32b0b9ad2bdbf86e2884d47474",
+        "sourceTreeSha256": "aeb2a54e69571f15c100bab2cfd70e95c56925f47b2fb3cdd3e39ceca9816ad5",
+        "textSha256": "7a572da0b519ebd833bdd4e44bc81fc8051847c07881602de7969a2e5053da7d",
+        "characters": 1439508,
+        "sourceLeafCount": 28354,
+        "retainedLeafCount": 27228,
+        "sourceNodeCount": 60302,
+        "structureCounts": {
+          "Law": 1,
+          "LawNum": 1,
+          "LawBody": 1,
+          "LawTitle": 1,
+          "EnactStatement": 2,
+          "TOC": 1,
+          "TOCLabel": 1,
+          "TOCChapter": 9,
+          "ChapterTitle": 18,
+          "ArticleRange": 9,
+          "TOCSupplProvision": 1,
+          "SupplProvisionLabel": 404,
+          "MainProvision": 1,
+          "Chapter": 9,
+          "Article": 1155,
+          "ArticleCaption": 1134,
+          "ArticleTitle": 1155,
+          "Paragraph": 4531,
+          "ParagraphNum": 4531,
+          "ParagraphSentence": 4531,
+          "Sentence": 15196,
+          "Item": 4975,
+          "ItemTitle": 4975,
+          "ItemSentence": 4975,
+          "Subitem1": 1738,
+          "Subitem1Title": 1738,
+          "Subitem1Sentence": 1738,
+          "Column": 3449,
+          "Subitem2": 429,
+          "Subitem2Title": 429,
+          "Subitem2Sentence": 429,
+          "TableStruct": 37,
+          "Table": 37,
+          "TableRow": 415,
+          "TableColumn": 1262,
+          "Ruby": 21,
+          "Rt": 21,
+          "Subitem3": 86,
+          "Subitem3Title": 86,
+          "Subitem3Sentence": 86,
+          "SupplProvision": 403,
+          "QuoteStruct": 8,
+          "ParagraphCaption": 20,
+          "AppdxStyle": 43,
+          "AppdxStyleTitle": 43,
+          "RelatedArticleNum": 42,
+          "StyleStruct": 41,
+          "Style": 41,
+          "Fig": 41,
+          "AppdxTable": 1,
+          "AppdxTableTitle": 1
+        }
+      },
+      "fragmentSha256": "36c5389015d7ee723e74abde839967e58e08210620fbb45f78b9baa79d43421c",
+      "translation": false,
+      "fullCountryCollection": false,
+      "characters": 1439508,
+      "html": "world-laws/jp-egov-332m50000040015_20261203_508m60000040021.html",
+      "localPath": "world-laws/jp-egov-332m50000040015_20261203_508m60000040021.html",
+      "repository": "world-law-jp-04",
+      "canonicalUrl": "https://nanalab.kr/world-law-jp-04/world-laws/jp-egov-332m50000040015_20261203_508m60000040021.html",
+      "titleMetadataComparison": {
+        "bodyTitle": "租税特別措置法施行規則",
+        "inventoryTitle": "租税特別措置法施行規則",
+        "comparison": "Official Ruby/Rt markup and outer ASCII whitespace ignored for metadata comparison only; original source tree and body metadata retained unchanged.",
+        "matched": true
+      },
+      "officialLawType": "MinisterialOrdinance",
+      "documentNature": "official-ministerial-ordinance",
+      "sourceReuseReview": {
+        "sourceSha256": "99431d42eb3be17fd7922a539e17050b3c9dc5ffa3184164a07ace600ff51fe0",
+        "documentNature": "official-ministerial-ordinance",
+        "basis": "Official Japanese ministerial legislative wording under Copyright Act Article13(1), with directly checked e-Gov PDL1.0 source and processing attribution. Selection metadata is the actual per-law history CurrentEnforced row, independently matched by the exact body; older list observations remain unchanged. No private commentary, media, tables, figures or formulas. No independent legal-force certification.",
+        "policy": "PDL1.0",
+        "policyUrl": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+        "scope": "Official API classification and dated snapshot only; no independent certification of current domestic or international legal force."
+      },
+      "selectionMetadataSource": {
+        "method": "actual-official-per-law-revision-history",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/332M50000040015",
+        "sha256": "5b41d627a40f16d594332f6ab9ea4031970440704fae87d44c963ad95a37c164",
+        "observedAt": "2026-12-13T11:16:13.555061+00:00",
+        "actualRevisionRow": {
+          "law_revision_id": "332M50000040015_20261203_508M60000040021",
+          "law_type": "MinisterialOrdinance",
+          "law_title": "租税特別措置法施行規則",
+          "law_title_kana": "そぜいとくべつそちほうしこうきそく",
+          "abbrev": "租特法施行規則",
+          "category": "国税",
+          "updated": "2026-12-03T00:05:57+09:00",
+          "amendment_promulgate_date": "2026-03-31",
+          "amendment_enforcement_date": "2026-12-03",
+          "amendment_enforcement_comment": null,
+          "amendment_scheduled_enforcement_date": null,
+          "amendment_law_id": "508M60000040021",
+          "amendment_law_title": "租税特別措置法施行規則等の一部を改正する省令",
+          "amendment_law_title_kana": null,
+          "amendment_law_num": "令和八年財務省令第二十一号",
+          "amendment_type": "3",
+          "repeal_status": "None",
+          "repeal_date": null,
+          "remain_in_force": false,
+          "mission": "New",
+          "current_revision_status": "CurrentEnforced"
+        }
+      },
+      "differingListObservation": {
+        "url": "https://laws.e-gov.go.jp/api/2/laws?law_id=332M50000040015&asof=2026-12-13&limit=1000",
+        "sha256": "09a1defbf0ce9262940eb0477eb6b40423c05c631635a5a37e74ea9f248d15c6",
+        "observedAt": "2026-12-13T11:19:17.412604+00:00",
+        "actualRevisionRow": {
+          "law_revision_id": "332M50000040015_20261120_508M60000040021",
+          "law_type": "MinisterialOrdinance",
+          "law_title": "租税特別措置法施行規則",
+          "law_title_kana": "そぜいとくべつそちほうしこうきそく",
+          "abbrev": "租特法施行規則",
+          "category": "国税",
+          "updated": "2026-12-01T10:11:09+09:00",
+          "amendment_promulgate_date": "2026-03-31",
+          "amendment_enforcement_date": "2026-11-20",
+          "amendment_enforcement_comment": null,
+          "amendment_scheduled_enforcement_date": null,
+          "amendment_law_id": "508M60000040021",
+          "amendment_law_title": "租税特別措置法施行規則等の一部を改正する省令",
+          "amendment_law_title_kana": null,
+          "amendment_law_num": "令和八年財務省令第二十一号",
+          "amendment_type": "3",
+          "repeal_status": "None",
+          "repeal_date": null,
+          "remain_in_force": false,
+          "mission": "New",
+          "current_revision_status": "PreviousEnforced"
+        },
+        "meaning": "Actual API views differ; list status was not rewritten or promoted. No independent legal-force inference."
+      },
+      "htmlSha256": "417eb5900f2e6f859e8fca1d9146532e4e808645163609b2c88125d836dd0bc2",
+      "articleSha256": "13bcf47e833e771cc1938fb8a60e6ecef34b4d32b3faa9840934c512556e3b43",
+      "sourceFragmentSha256": "36c5389015d7ee723e74abde839967e58e08210620fbb45f78b9baa79d43421c"
+    }
+  ]
+}
